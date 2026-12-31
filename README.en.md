@@ -4,7 +4,7 @@
 
 # Jewel Maker Studio (JMStudio)
 
-Parametric jewelry CAD inside Blender. Change the size, the width or the stone, and the rows, prongs, seats and weight are worked out again for you. Free, no sign-up, open source.
+Parametric jewelry CAD inside Blender. [Visit the project's website](https://azamatzaseev.ru/jewelmakerstudio). Change the size, the width or the stone, and the rows, prongs, seats and weight are worked out again for you. Free, no sign-up, open source.
 
 **[Download the add-on 1.0.1](docs/download/jewelmaker_studio-1.0.1.zip)** · [Guide](jewelmaker_studio/README.en.md) · [What has been tested](jewelmaker_studio/STATUS.en.md) · [Changelog](jewelmaker_studio/CHANGELOG.en.md)
 
