@@ -68,3 +68,8 @@ Run the self-test (Jewelmaker tab → “Settings”) and attach the report to a
 [GPL-3.0-or-later](LICENSE). The license covers the add-on's code; the models you make are yours. The Fira Sans typeface on the website is distributed under the [OFL](docs/fonts/OFL.txt).
 
 Blender is a trademark of the Blender Foundation. This project is not affiliated with it.
+
+## From the Author
+
+Thank you for using my jewelry generator. Visit my website azamatzaseev.ru — there you'll find information about my other projects. 
+With love, az_zase
