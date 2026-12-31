@@ -207,3 +207,8 @@ Blender and the numpy that comes with it. No other add-ons, external packages or
 The checks find geometric problems and violations of the limits you set. They do not guarantee that a piece will cast or mill. Alloy densities are reference values: confirm them with your supplier. The add-on does not calculate toolpaths.
 
 License: GPL-3.0-or-later.
+
+## From the Author
+
+Thank you for using my jewelry generator. Visit my website [azamatzaseev.ru](https://azamatzaseev.ru) — there you'll find information about my other projects. 
+With love, az_zase
