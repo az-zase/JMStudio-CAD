@@ -2,6 +2,13 @@
 
 [Русский](CHANGELOG.md) · **English**
 
+## 1.0.2 – December 31, 2026
+
+- A note under the “Self-test” button says that the test may take a while and should be left to finish.
+- The manifest follows the Blender Extensions rules: the tagline and the reason for file access are within 64 characters, the author, website and year are given, the obsolete `bl_info` block is gone.
+- In the Blender extensions list the add-on is now called Jewel Maker Studio, as on the website. It installs over the old version; the tab and your pieces stay where they are.
+- Unused variables and imports removed from the code. Pieces are built exactly as before.
+
 ## 1.0.1 – December 30, 2026
 
 - **Prongs on hearts and pears are symmetrical.** With 5 prongs, the number the add-on itself suggests for these cuts, one side of the stone got two prongs and the other got one. Now one prong holds the tip and the rest stand in pairs on the left and right. On a heart with 5 prongs none falls into the cleft any more.

@@ -1,0 +1,16 @@
+name: Идея / Idea
+description: Чего не хватает / What is missing
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Что вы хотите сделать / What you want to do
+      description: Какое изделие или шаг работы, как вы делаете это сейчас / Which piece or step of work, and how you do it now
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Пример / Example
+      description: Размеры, фото или эскиз / Dimensions, a photo or a sketch

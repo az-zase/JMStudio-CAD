@@ -185,7 +185,6 @@ def on_load(*_args):
 
 
 def show_cutters(context):
-    from . import object_manager as om
     for o in context.view_layer.objects:
         if o.jms.role in {"CUTTER", "NOTCH"}:
             o.hide_set(not context.scene.jms.show_cutters)

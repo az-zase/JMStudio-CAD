@@ -8,12 +8,12 @@ from ..core.i18n import tr
 from ..core import analysis as an
 from ..core import compat, heightmap, sampling
 from ..core import object_manager as om
-from ..core import solid, unite
+from ..core import unite
 from ..core.geometry import MeshData, lathe
 from ..core.math_utils import GeometryError, rot
 from ..core.solid import inflate
 from ..core.report import Report
-from . import checks, materials, writers
+from . import materials, writers
 
 SHRINK = {"AG": 2.2, "AU": 1.8}
 

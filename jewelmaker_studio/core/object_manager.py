@@ -278,8 +278,7 @@ def skin_of(s, inv):
     if is_product(s) and s.type == "MESH":
         key = (params_key(s), tuple(np.round(m, 5).ravel()))
         if _skins.get(s.name, (None,))[0] != key:
-            gen, vals = generator_of(s), read_values(s)
-            x = build_of(s, True, 1.5, vals)[0].mesh().transformed(m)
+            x = build_of(s, True, 1.5, read_values(s))[0].mesh().transformed(m)
             _keep_skin(s.name, key, x.verts, x.tris())
     else:
         v, t = surface_arrays(s, inv)

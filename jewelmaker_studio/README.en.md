@@ -1,22 +1,26 @@
-# Jewelmaker Studio (JMStudio) 1.0.1
+# Jewel Maker Studio (JMStudio) 1.0.2
 
 [Русский](README.md) · **English**
 
 Parametric jewelry CAD for Blender: from a stone and a prong to a render and a file for the machine. Works without other add-ons.
 
-**Testing.** Everything in version 1.0 passed the self-test in Blender 5.3.1 on Windows 11: 29 stages of 29, no errors or warnings (report of build 0.14.0, December 30, 2026; since then one label and the prong layout have changed, checked by automated tests outside Blender). The add-on has not been tested on macOS or Linux. The state of every function is listed in [STATUS.en.md](STATUS.en.md).
+**Add-on website:** [azamatzaseev.ru/jewelmakerstudio](https://azamatzaseev.ru/jewelmakerstudio/en/): a catalogue of pieces, 22 cuts and 33 gemstones in 3D.
+
+**Please visit the developer's website too:** [azamatzaseev.ru](https://azamatzaseev.ru/).
+
+**Testing.** Everything in version 1.0 passed the self-test in Blender 5.3.1 on Windows 11: 29 stages of 29, no errors or warnings (report of build 0.14.0, December 30, 2026; the prong layout and some labels have changed since, checked by automated tests outside Blender). The add-on has not been tested on macOS or Linux. The state of every function is listed in [STATUS.en.md](STATUS.en.md).
 
 ## Install
 
 1. Blender 5.0 or newer; the add-on is made for 5.3.
-2. Edit → Preferences → Add-ons → arrow at the top right → **Install from Disk** → choose `jewelmaker_studio-1.0.1.zip`. Do not unpack the archive.
+2. Edit → Preferences → Add-ons → arrow at the top right → **Install from Disk** → choose `jewelmaker_studio-1.0.2.zip`. Do not unpack the archive.
 3. JewelCraft is not needed. If you have it, you can remove it: stones in old files will stay.
 4. In the 3D Viewport press **N** and open the **Jewelmaker** tab.
 5. In the “Jewelmaker Studio” panel press **Set up the scene in millimeters**.
 
 ## Language
 
-Jewelmaker tab → “Getting started” or “Settings” → the **“Язык / Language”** field: “Авто / Auto”, “Русский”, “English”. The same field is in Edit → Preferences → Add-ons → Jewelmaker Studio.
+Jewelmaker tab → “Getting started” or “Settings” → the **“Язык / Language”** field: “Авто / Auto”, “Русский”, “English”. The same field is in Edit → Preferences → Add-ons → Jewel Maker Studio.
 
 Labels change at once, there is no need to restart Blender, and pieces keep their parameters. “Auto” takes the language of Blender or, if that is not set or is English, the language of the system. Messages, reports, the passport, the machine sheet and the names of new objects follow the chosen language too. Objects that already exist keep their names.
 
@@ -207,8 +211,3 @@ Blender and the numpy that comes with it. No other add-ons, external packages or
 The checks find geometric problems and violations of the limits you set. They do not guarantee that a piece will cast or mill. Alloy densities are reference values: confirm them with your supplier. The add-on does not calculate toolpaths.
 
 License: GPL-3.0-or-later.
-
-## From the Author
-
-Thank you for using my jewelry generator. Visit my website [azamatzaseev.ru](https://azamatzaseev.ru) — there you'll find information about my other projects. 
-With love, az_zase

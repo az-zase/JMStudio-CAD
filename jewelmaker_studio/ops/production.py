@@ -302,7 +302,7 @@ class JMS_OT_export(Op, bpy.types.Operator):
 class JMS_OT_selftest(bpy.types.Operator):
     bl_idname = "jms.selftest"
     bl_label = "Самодиагностика"
-    bl_description = "Проверить аддон в этой установке Blender: все генераторы, параметры, вырезы, камни, рендер, экспорт. Работает в отдельной временной сцене"
+    bl_description = "Проверить аддон в этой установке Blender: все генераторы, параметры, вырезы, камни, рендер, экспорт. Работает в отдельной временной сцене. Может потребоваться время, дождитесь окончания"
 
     def execute(self, context):
         from ..tests import selftest

@@ -1,0 +1,31 @@
+name: Ошибка / Bug
+description: Что-то работает не так / Something does not work
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Что случилось / What happened
+      description: Что вы нажимали, что ожидали и что получили / What you clicked, what you expected and what you got
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия аддона / Add-on version
+      description: Внизу панели «Настройки» / At the bottom of the Settings panel
+      placeholder: "1.0.2"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Blender и система / Blender and system
+      placeholder: "Blender 5.3.1, Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Отчёт самодиагностики / Self-test report
+      description: Перетащите сюда selftest_report.txt, снимок экрана или crash.txt / Drop selftest_report.txt, a screenshot or crash.txt here

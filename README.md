@@ -1,16 +1,14 @@
-<p align="center"><img src="docs/img/cover.png" alt="Jewel Maker Studio: ювелирный CAD для Blender" width="100%"></p>
+<p align="center"><img src="docs/img/cover-ru.webp" alt="Jewel Maker Studio: ювелирный CAD для Blender" width="100%"></p>
 
 **Русский** · [English](README.en.md)
 
 # Jewel Maker Studio (JMStudio)
 
-Параметрический ювелирный CAD внутри Blender. [Посетите сайт проекта](https://azamatzaseev.ru/jewelmakerstudio). Вы меняете размер, ширину или камень, а ряды, крапаны, посадочные места и масса пересчитываются сами. Бесплатно, без регистрации, код открыт.
+Параметрический ювелирный CAD внутри Blender. Вы меняете размер, ширину или камень, а ряды, крапаны, посадочные места и масса пересчитываются сами. Бесплатно, без регистрации, код открыт.
 
-**[Скачать аддон 1.0.1](docs/download/jewelmaker_studio-1.0.1.zip)** · [Инструкция](jewelmaker_studio/README.md) · [Что проверено](jewelmaker_studio/STATUS.md) · [История версий](jewelmaker_studio/CHANGELOG.md)
+**[Скачать аддон 1.0.2](downloads/jewelmaker_studio-1.0.2.zip)** · **[Сайт аддона](https://azamatzaseev.ru/jewelmakerstudio/)** · [Инструкция](jewelmaker_studio/README.md) · [Что проверено](jewelmaker_studio/STATUS.md) · [История версий](jewelmaker_studio/CHANGELOG.md)
 
-> Проверено в Blender 5.3.1 на Windows 11: сборка 0.14.0 прошла самодиагностику полностью, 29 этапов из 29. Исправление крапанов в 1.0.1 проверено пока только автотестами. На macOS и Linux аддон пока не проверялся.
-
-<img src="docs/img/stages.webp" alt="Одно кольцо: чертёж, воск, отливка, готовое с камнями" width="100%">
+> На [сайте аддона](https://azamatzaseev.ru/jewelmakerstudio/) кольцо можно покрутить и перестроить прямо в браузере, там же каталог из 155 изделий и камни в 3D. Буду рад, если вы зайдёте и на сайт разработчика: **[azamatzaseev.ru](https://azamatzaseev.ru/)**.
 
 ## Что умеет
 
@@ -23,21 +21,66 @@
 - **Студия рендера** и **технический паспорт** изделия.
 - **Интерфейс на русском и английском**, переключается без перезапуска Blender.
 
-<img src="docs/img/pieces.webp" alt="Изделия, построенные генераторами аддона" width="100%">
+<img src="docs/img/pieces-ru.webp" alt="Кольца, серьги, подвески, цепи и браслеты, построенные генераторами аддона" width="100%">
 
-Изделия на картинке построены генераторами аддона и нарисованы для сайта вне Blender. Полный каталог – 155 изделий и деталей – на сайте.
+<sub>Изделия на картинке построены генераторами аддона и нарисованы вне Blender. Снимки ниже сделаны в самом Blender.</sub>
 
-### 22 огранки
+## В окне Blender
 
-<img src="docs/img/cuts.webp" alt="22 огранки камней" width="100%">
+<table>
+<tr>
+<td valign="top" width="33%"><b>Посадочные места</b><br>Витой браслет из готового пресета. Места под камни и корнеры уже вырезаны и следуют за витком, осталось поставить камни.<br><br><img src="docs/img/screens/work-seats.webp" alt="Посадочные места" width="100%"></td>
+<td valign="top" width="33%"><b>Дорожка камней</b><br>Камни сидят на поверхности и поворачиваются вместе с витком. Закрепку выбирают в одном списке: крапаны, глухая, паве, канал, общие крапаны или одни посадочные места.<br><br><img src="docs/img/screens/work-track.webp" alt="Дорожка камней" width="100%"></td>
+<td valign="top" width="33%"><b>Готовый кадр</b><br>«Студия и рендер» ставит свет, камеру и фон одной кнопкой. Так браслет выглядит прямо в окне Blender, до сохранения кадра в файл.<br><br><img src="docs/img/screens/work-studio.webp" alt="Готовый кадр" width="100%"></td>
+</tr>
+</table>
 
-### 33 камня
+<details>
+<summary><b>Все разделы панели: 15 снимков</b></summary>
 
-<img src="docs/img/gemstones.webp" alt="33 вида камней из библиотеки аддона" width="100%">
+Снимки сделаны в Blender 5.3 с английским интерфейсом. Русский включается полем «Язык / Language».
+
+<table>
+<tr>
+<td valign="top" width="33%"><b>Вкладка Jewelmaker</b><br>Весь аддон на одной вкладке боковой панели. Разделы идут по ходу работы: от первого шага до экспорта.<br><br><img src="docs/img/screens/list.webp" alt="Вкладка Jewelmaker" width="100%"></td>
+<td valign="top" width="33%"><b>С чего начать</b><br>Восемь шагов от пустой сцены до файла для станка. Кнопки становятся доступны по мере готовности модели.<br><br><img src="docs/img/screens/start.webp" alt="С чего начать" width="100%"></td>
+<td valign="top" width="33%"><b>Кольца, серьги, подвески</b><br>Плюс создаёт изделие, значок справа открывает готовые пресеты.<br><br><img src="docs/img/screens/catalog.webp" alt="Кольца, серьги, подвески" width="100%"></td>
+</tr>
+<tr>
+<td valign="top" width="33%"><b>Цепи и браслеты</b><br>Цепь, жёсткий браслет, браслет с камнями, восемь видов замков и фурнитуры. Замок или шарнир можно поставить на изделие и сдвинуть по кругу.<br><br><img src="docs/img/screens/chains.webp" alt="Цепи и браслеты" width="100%"></td>
+<td valign="top" width="33%"><b>Камни</b><br>Огранка, вид камня и размер, дорожка камней по изделию, карта раскладки, ведомость и проверка зазоров.<br><br><img src="docs/img/screens/stones.webp" alt="Камни" width="100%"></td>
+<td valign="top" width="33%"><b>Закрепки</b><br>Крапаны, парные и общие крапаны, глухая, паве, канал или одни посадочные места. Размеры подбираются по камню.<br><br><img src="docs/img/screens/settings.webp" alt="Закрепки" width="100%"></td>
+</tr>
+<tr>
+<td valign="top" width="33%"><b>Распределение и элементы</b><br>Раскладка по изделию, по кругу, спирали, сетке, вдоль кривой или случайно с ограничениями. Свои детали хранятся в «Моих элементах».<br><br><img src="docs/img/screens/layout.webp" alt="Распределение и элементы" width="100%"></td>
+<td valign="top" width="33%"><b>Цветы, орнаменты, текст</b><br>Цветок, лист, ветка, свободная форма и профиль вдоль вашей кривой. Ниже рельеф, бордюр, филигрань, узлы и гравировка.<br><br><img src="docs/img/screens/art.webp" alt="Цветы, орнаменты, текст" width="100%"></td>
+<td valign="top" width="33%"><b>Геометрия</b><br>Булевы операции, фаски и скругления, толщина, сглаживание, массивы, полость внутри и починка сетки.<br><br><img src="docs/img/screens/geometry.webp" alt="Геометрия" width="100%"></td>
+</tr>
+<tr>
+<td valign="top" width="33%"><b>Материалы и масса</b><br>Сплав с плотностью и ценой, свои сплавы, расчёт массы по объёму модели.<br><br><img src="docs/img/screens/materials.webp" alt="Материалы и масса" width="100%"></td>
+<td valign="top" width="33%"><b>Производство</b><br>Проверка сетки, толщины стенок, литья и доступности для фрезы. Здесь же добавляется литник.<br><br><img src="docs/img/screens/production.webp" alt="Производство" width="100%"></td>
+<td valign="top" width="33%"><b>Подготовка для ЧПУ и ArtCAM</b><br>Отдельная сетка для станка: воск или металл, усадка, припуск, метки под камни и карты высот TIFF. Траектории считает сам ArtCAM.<br><br><img src="docs/img/screens/cnc.webp" alt="Подготовка для ЧПУ и ArtCAM" width="100%"></td>
+</tr>
+<tr>
+<td valign="top" width="33%"><b>Студия и рендер</b><br>Фон, ракурс, отделка металла, кадр и качество. Есть прозрачный фон и облёт на 360°.<br><br><img src="docs/img/screens/studio.webp" alt="Студия и рендер" width="100%"></td>
+<td valign="top" width="33%"><b>Экспорт и паспорт</b><br>STL и другие форматы, проверка перед сохранением, компенсация усадки. Рядом с моделью ложится технический паспорт.<br><br><img src="docs/img/screens/export.webp" alt="Экспорт и паспорт" width="100%"></td>
+<td valign="top" width="33%"><b>Настройки</b><br>Язык, миллиметры, подсказки, перенос параметров в файл и самодиагностика.<br><br><img src="docs/img/screens/prefs.webp" alt="Настройки" width="100%"></td>
+</tr>
+</table>
+
+</details>
+
+## Камни
+
+<img src="docs/img/stones-ru.webp" alt="22 огранки и 33 вида камней" width="100%">
+
+## Производство
+
+<img src="docs/img/production-ru.webp" alt="Ровная сетка крупным планом и карты высот для станка" width="100%">
 
 ## Установка
 
-1. Скачайте [jewelmaker_studio-1.0.1.zip](docs/download/jewelmaker_studio-1.0.1.zip) и не распаковывайте его.
+1. Скачайте [jewelmaker_studio-1.0.2.zip](downloads/jewelmaker_studio-1.0.2.zip) и не распаковывайте его.
 2. В Blender 5.0 или новее: Edit → Preferences → Add-ons → стрелка справа вверху → **Install from Disk**.
 3. В 3D Viewport нажмите **N**, откройте вкладку **Jewelmaker** и идите по кнопкам панели «С чего начать».
 
@@ -45,12 +88,16 @@
 
 > Не скачивайте репозиторий кнопкой Code → Download ZIP для установки: Blender ждёт именно архив аддона из ссылки выше.
 
+**Проверено:** Blender 5.3.1, Windows 11. Сборка 0.14.0 прошла самодиагностику полностью, 29 этапов из 29, изменения версий 1.0 проверены автотестами. На macOS и Linux аддон пока не проверялся.
+
 ## Что в репозитории
 
 | Папка | Содержание |
 |---|---|
+| [`downloads/`](downloads) | готовый архив для установки |
 | [`jewelmaker_studio/`](jewelmaker_studio) | исходный код аддона, инструкция, история версий |
 | [`tests/`](tests) | автотесты, которые идут без Blender |
+| [`docs/`](docs) | картинки для этой страницы |
 
 Запуск автотестов: Python 3.13 и numpy.
 
@@ -61,15 +108,14 @@ python -m unittest
 
 ## Нашли ошибку
 
-Запустите самодиагностику (вкладка Jewelmaker → «Настройки») и приложите отчёт к новому обращению в Issues. Подробнее в [CONTRIBUTING.md](CONTRIBUTING.md).
+Запустите самодиагностику (вкладка Jewelmaker → «Настройки») и дождитесь её окончания: это может занять несколько минут. Приложите отчёт к новому обращению в Issues. Подробнее в [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Лицензия
 
-[GPL-3.0-or-later](LICENSE). Лицензия относится к коду аддона, модели, которые вы сделали, принадлежат вам. Шрифт сайта Fira Sans распространяется по [OFL](docs/fonts/OFL.txt).
+[GPL-3.0-or-later](LICENSE). Лицензия относится к коду аддона, модели, которые вы сделали, принадлежат вам.
 
 Blender - товарный знак Blender Foundation. Проект с фондом не связан.
 
-## От автора
+---
 
-Спасибо что пользуетесь моим генератором украшений. Посетите мой сайт [azamatzaseev.ru](https://azamatzaseev.ru), там есть информация о других моих проектах. 
-С любовью, az_zase
+Автор: Азамат Засеев. Сайт разработчика: **[azamatzaseev.ru](https://azamatzaseev.ru/)** · Сайт аддона: **[azamatzaseev.ru/jewelmakerstudio](https://azamatzaseev.ru/jewelmakerstudio/)**

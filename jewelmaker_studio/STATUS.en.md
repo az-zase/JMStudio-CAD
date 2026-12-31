@@ -1,16 +1,16 @@
-# Actual state of the functions, version 1.0.1
+# Actual state of the functions, version 1.0.2
 
 [Русский](STATUS.md) · **English**
 
 How to read it:
 
-- **Tested in Blender**: the function passed the self-test of one of the versions 0.9.2 to 0.14.0 in Blender 5.3.1 on Windows 11. Since 0.14.0 one label (1.0.0) and the prong layout (1.0.1) have changed; 1.0.0 and 1.0.1 themselves have not been run in Blender yet.
+- **Tested in Blender**: the function passed the self-test of one of the versions 0.9.2 to 0.14.0 in Blender 5.3.1 on Windows 11. Since 0.14.0 the labels, the prong layout (1.0.1) and the manifest (1.0.2) have changed. Version 1.0.1 has been opened in Blender 5.3.1: screenshots show the panels, a bangle with a stone track, the cuts and the render studio working. The full self-test of the 1.0 versions has not been run yet.
 - **Core only**: the calculation is checked by automated tests outside Blender.
 
 | Function | State | Checked by | Limits |
 |---|---|---|---|
 | Install, registration, handlers | tested in Blender | self-test | disabling and enabling again: simulator only |
-| Interface, 16 sections | done | simulator | look and comfort of use not reviewed |
+| Interface, 16 sections | done | screenshots of every section of 1.0.1 in Blender 5.3.1 | comfort of use not reviewed |
 | **English interface, switching on the fly** | done | the Blender 5.3.1 report was made in Russian; automated tests: every string in the code is translated; simulator: no Russian words left in panels, messages, reports and files, pieces survive the switch | internal failure messages of the self-test stay in Russian |
 | Parameters and live preview | tested in Blender | 290 changes without duplicates | smoothness while dragging a slider not measured |
 | Rings: band, signet, solitaire, pavé, woven, openwork | tested in Blender | presets, parameters and Final | 4 to 5 strands need the height adjusted |
@@ -60,6 +60,7 @@ How to read it:
 - Self-test 0.12.0 in Blender 5.3.1, Windows 11 (December 29, 2026): 27 stages of 27 without errors or warnings.
 - Self-test 0.14.0 in Blender 5.3.1, Windows 11 (December 30, 2026): 29 stages of 29 without errors or warnings.
 - Version 1.0.0 differs from 0.14.0 in the number, the documents, the absence of notes in the code and one label (the gemstone “Emerald”). Otherwise the parsed code of both versions is identical.
-- 1.0.1 changes only the layout of prongs around the stone (`generators/settings.py`). It is checked by automated tests and on a simulator and has not been run in Blender yet.
-- Automated tests 1.0.1: 127 of 127.
+- 1.0.1 changes only the layout of prongs around the stone (`generators/settings.py`). It is checked by automated tests and on a simulator.
+- 1.0.2 changes the manifest and the note at the self-test and removes unused variables. A separate automated test checks the manifest rules; the archive has not been checked with `blender --command extension validate` yet.
+- Automated tests 1.0.2: 134 of 134.
 - Not checked by hand: the look of the panels, dragging sliders, the stone map over the viewport, importing the set into ArtCAM, export to BLEND, macOS and Linux.

@@ -1,13 +1,15 @@
 schema_version = "1.0.0"
 id = "jewelmaker_studio"
-version = "1.0.1"
-name = "Jewelmaker Studio"
-tagline = "Parametric jewelry CAD with gems, settings, render studio and CNC prep"
-maintainer = "Jewelmaker Studio"
+version = "1.0.2"
+name = "Jewel Maker Studio"
+tagline = "Parametric jewelry CAD: rings, gems, settings, render, CNC"
+maintainer = "Azamat Zaseev"
 type = "add-on"
+website = "https://azamatzaseev.ru/jewelmakerstudio/"
 tags = ["Modeling", "Object", "Mesh", "Import-Export", "Render"]
 blender_version_min = "5.0.0"
 license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Azamat Zaseev"]
 
 [permissions]
-files = "Export models, save presets, alloys, own parts and model passports"
+files = "Export models and save presets, alloys and model passports"

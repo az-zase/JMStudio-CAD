@@ -196,10 +196,8 @@ def chain(p, q, sources):
         if best is None:
             raise GeometryError("Плоское плетение не собирается с такими размерами: сделайте звено шире или проволоку тоньше")
         pitch, ang, c = best
-        c2 = c
     else:
         pitch = solve_pitch(c, apply_m(rot((1, 0, 0), math.pi / 2), c), need, L)
-        c2 = apply_m(rot((1, 0, 0), math.pi / 2), c)
     n = int((total if closed else total - (p["link_l"] - pitch)) / pitch + 1e-6)
     if not flat and closed:
         n -= n % 2
@@ -279,9 +277,6 @@ def _decor(p, q, path, closed, total, b, up):
     e_r = d * .95
     half = np.abs(out[np.abs(out[:, 1]) < W * .2, 0]).max()
     ex = half + e_r * .75
-    body = MeshData.merge([extrude(out, -d / 2, d / 2, hole, bevel=d * .18, bevel_seg=2),
-                           torus(e_r, d * .32, q.n(24, 12), q.n(10, 6)).transformed(trans(ex, 0, 0)),
-                           torus(e_r, d * .32, q.n(24, 12), q.n(10, 6)).transformed(trans(-ex, 0, 0))])
     jw = d * .6
     jr = (d * .32 + jw / 2 + p["clearance"]) * 1.35
     jr = max(jr, d * .75)

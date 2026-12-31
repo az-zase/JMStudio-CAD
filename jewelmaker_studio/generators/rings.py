@@ -261,7 +261,6 @@ def ring_signet(p, q, sources):
     we = max(wb + (full * 0.93 - wb) * .55, wb)
     r_end = zt / math.cos(ae)
     for a in rest:
-        side = 1 if a <= math.pi else -1
         k = min(a, TAU - a)
         s = smoothstep(k, ae, ae + math.radians(75))
         s2 = float(smoothstep(k, ae, ae + math.radians(28)))

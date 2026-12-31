@@ -722,6 +722,7 @@ class JMS_PT_prefs(Closed, bpy.types.Panel):
         c.operator("jms.params_export", icon=icon("EXPORT"))
         c.operator("jms.params_import", icon=icon("IMPORT"))
         L.operator("jms.selftest", icon=icon("CHECKMARK"))
+        wrap(L, context, "Может потребоваться время, дождитесь окончания.", "TIME")
         L.label(text=f"Версия аддона {addon_version()}, Blender {version_text()}")
 
 
