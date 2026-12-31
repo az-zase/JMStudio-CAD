@@ -71,5 +71,5 @@ Blender is a trademark of the Blender Foundation. This project is not affiliated
 
 ## From the Author
 
-Thank you for using my jewelry generator. Visit my website [azamatzaseev.ru](url) — there you'll find information about my other projects. 
+Thank you for using my jewelry generator. Visit my website [azamatzaseev.ru](https://azamatzaseev.ru) — there you'll find information about my other projects. 
 With love, az_zase
