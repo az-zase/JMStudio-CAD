@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "jewelmaker_studio"
+version = "1.0.1"
+name = "Jewelmaker Studio"
+tagline = "Parametric jewelry CAD with gems, settings, render studio and CNC prep"
+maintainer = "Jewelmaker Studio"
+type = "add-on"
+tags = ["Modeling", "Object", "Mesh", "Import-Export", "Render"]
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Export models, save presets, alloys, own parts and model passports"
