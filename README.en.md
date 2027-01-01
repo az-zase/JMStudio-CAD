@@ -1,12 +1,12 @@
-<p align="center"><img src="docs/img/cover-en.webp" alt="Jewel Maker Studio: jewelry CAD for Blender" width="100%"></p>
+<p align="center"><img src="docs/img/cover-en.webp" alt="Jewel Maker Studio CAD: jewelry CAD for Blender" width="100%"></p>
 
 [Русский](README.md) · **English**
 
-# Jewel Maker Studio (JMStudio)
+# Jewel Maker Studio CAD (JMStudio CAD)
 
 Parametric jewelry CAD inside Blender. Change the size, the width or the stone, and the rows, prongs, seats and weight are worked out again for you. Free, no sign-up, open source.
 
-**[Download the add-on 1.0.2](downloads/jewelmaker_studio-1.0.2.zip)** · **[Add-on website](https://azamatzaseev.ru/jewelmakerstudio/en/)** · [Guide](jewelmaker_studio/README.en.md) · [What has been tested](jewelmaker_studio/STATUS.en.md) · [Changelog](jewelmaker_studio/CHANGELOG.en.md)
+**[Download the add-on 1.0.3](downloads/jewelmaker_studio-1.0.3.zip)** · **[Add-on website](https://azamatzaseev.ru/jewelmakerstudio/en/)** · [Guide](jewelmaker_studio/README.en.md) · [What has been tested](jewelmaker_studio/STATUS.en.md) · [Changelog](jewelmaker_studio/CHANGELOG.en.md)
 
 > On the [add-on website](https://azamatzaseev.ru/jewelmakerstudio/en/) you can turn and rebuild a ring right in the browser, and browse a catalogue of 155 pieces and gemstones in 3D. Please visit the developer's website too: **[azamatzaseev.ru](https://azamatzaseev.ru/)**.
 
@@ -80,7 +80,7 @@ Taken in Blender 5.3 with the English interface.
 
 ## Install
 
-1. Download [jewelmaker_studio-1.0.2.zip](downloads/jewelmaker_studio-1.0.2.zip) and do not unpack it.
+1. Download [jewelmaker_studio-1.0.3.zip](downloads/jewelmaker_studio-1.0.3.zip) and do not unpack it.
 2. In Blender 5.0 or newer: Edit → Preferences → Add-ons → arrow at the top right → **Install from Disk**.
 3. In the 3D Viewport press **N**, open the **Jewelmaker** tab and follow the buttons of the “Getting started” panel.
 

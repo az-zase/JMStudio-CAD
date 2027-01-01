@@ -1,12 +1,12 @@
-<p align="center"><img src="docs/img/cover-ru.webp" alt="Jewel Maker Studio: ювелирный CAD для Blender" width="100%"></p>
+<p align="center"><img src="docs/img/cover-ru.webp" alt="Jewel Maker Studio CAD: ювелирный CAD для Blender" width="100%"></p>
 
 **Русский** · [English](README.en.md)
 
-# Jewel Maker Studio (JMStudio)
+# Jewel Maker Studio CAD (JMStudio CAD)
 
 Параметрический ювелирный CAD внутри Blender. Вы меняете размер, ширину или камень, а ряды, крапаны, посадочные места и масса пересчитываются сами. Бесплатно, без регистрации, код открыт.
 
-**[Скачать аддон 1.0.2](downloads/jewelmaker_studio-1.0.2.zip)** · **[Сайт аддона](https://azamatzaseev.ru/jewelmakerstudio/)** · [Инструкция](jewelmaker_studio/README.md) · [Что проверено](jewelmaker_studio/STATUS.md) · [История версий](jewelmaker_studio/CHANGELOG.md)
+**[Скачать аддон 1.0.3](downloads/jewelmaker_studio-1.0.3.zip)** · **[Сайт аддона](https://azamatzaseev.ru/jewelmakerstudio/)** · [Инструкция](jewelmaker_studio/README.md) · [Что проверено](jewelmaker_studio/STATUS.md) · [История версий](jewelmaker_studio/CHANGELOG.md)
 
 > На [сайте аддона](https://azamatzaseev.ru/jewelmakerstudio/) кольцо можно покрутить и перестроить прямо в браузере, там же каталог из 155 изделий и камни в 3D. Буду рад, если вы зайдёте и на сайт разработчика: **[azamatzaseev.ru](https://azamatzaseev.ru/)**.
 
@@ -80,7 +80,7 @@
 
 ## Установка
 
-1. Скачайте [jewelmaker_studio-1.0.2.zip](downloads/jewelmaker_studio-1.0.2.zip) и не распаковывайте его.
+1. Скачайте [jewelmaker_studio-1.0.3.zip](downloads/jewelmaker_studio-1.0.3.zip) и не распаковывайте его.
 2. В Blender 5.0 или новее: Edit → Preferences → Add-ons → стрелка справа вверху → **Install from Disk**.
 3. В 3D Viewport нажмите **N**, откройте вкладку **Jewelmaker** и идите по кнопкам панели «С чего начать».
 

@@ -87,7 +87,7 @@ def create_buttons(layout, *cats):
 
 class JMS_PT_main(Base, bpy.types.Panel):
     bl_idname = "JMS_PT_main"
-    bl_label = "Jewelmaker Studio"
+    bl_label = "Jewel Maker Studio CAD"
     bl_order = 0
 
     def draw(self, context):

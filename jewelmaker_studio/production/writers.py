@@ -21,7 +21,7 @@ def write_stl(path, v, t):
     rec = np.zeros(len(t), dtype=[("n", "<f4", 3), ("v", "<f4", (3, 3)), ("a", "<u2")])
     rec["n"], rec["v"] = n, v[t]
     with open(path, "wb") as f:
-        f.write(b"Jewelmaker Studio, units: mm".ljust(80, b" "))
+        f.write(b"Jewel Maker Studio CAD, units: mm".ljust(80, b" "))
         f.write(struct.pack("<I", len(t)))
         f.write(rec.tobytes())
     return len(t)
@@ -40,7 +40,7 @@ def read_stl(path):
 def write_obj(path, items):
     base = 1
     with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write("# Jewelmaker Studio, units: mm\n")
+        f.write("# Jewel Maker Studio CAD, units: mm\n")
         for name, v, t in items:
             t = _drop_degenerate(v, t)
             f.write(f"o {name.replace(' ', '_')}\n")
@@ -59,7 +59,7 @@ def write_3mf(path, items):
         out.append(f'<object id="{i}" type="model" name="{escape(name, {chr(34): "&quot;"})}"><mesh><vertices>{vs}</vertices><triangles>{ts}</triangles></mesh></object>')
         build.append(f'<item objectid="{i}"/>')
     model = ('<?xml version="1.0" encoding="UTF-8"?>\n<model unit="millimeter" xml:lang="ru" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02">'
-             f'<metadata name="Application">Jewelmaker Studio</metadata><resources>{"".join(out)}</resources><build>{"".join(build)}</build></model>')
+             f'<metadata name="Application">Jewel Maker Studio CAD</metadata><resources>{"".join(out)}</resources><build>{"".join(build)}</build></model>')
     types = ('<?xml version="1.0" encoding="UTF-8"?>\n<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
              '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'
              '<Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/></Types>')

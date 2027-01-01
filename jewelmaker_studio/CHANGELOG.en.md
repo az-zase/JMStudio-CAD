@@ -2,11 +2,15 @@
 
 [Русский](CHANGELOG.md) · **English**
 
+## 1.0.3 – January 1, 2027
+
+- **New name: Jewel Maker Studio CAD, JMStudio CAD for short.** It appears in the extensions list, the panel, the passport, the self-test report and in STL, OBJ and 3MF files.
+- The tab is still called Jewelmaker. The update installs over the old version; your pieces, presets and settings stay where they are.
+
 ## 1.0.2 – December 31, 2026
 
 - A note under the “Self-test” button says that the test may take a while and should be left to finish.
 - The manifest follows the Blender Extensions rules: the tagline and the reason for file access are within 64 characters, the author, website and year are given, the obsolete `bl_info` block is gone.
-- In the Blender extensions list the add-on is now called Jewel Maker Studio, as on the website. It installs over the old version; the tab and your pieces stay where they are.
 - Unused variables and imports removed from the code. Pieces are built exactly as before.
 
 ## 1.0.1 – December 30, 2026

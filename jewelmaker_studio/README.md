@@ -1,4 +1,4 @@
-# Jewel Maker Studio (JMStudio) 1.0.2
+# Jewel Maker Studio CAD (JMStudio CAD) 1.0.3
 
 **Русский** · [English](README.en.md)
 
@@ -13,14 +13,14 @@
 ## Установка
 
 1. Blender 5.0 или новее, целевая версия - 5.3.
-2. Edit → Preferences → Add-ons → стрелка в правом верхнем углу → **Install from Disk** → выберите `jewelmaker_studio-1.0.2.zip`. Распаковывать архив не нужно.
+2. Edit → Preferences → Add-ons → стрелка в правом верхнем углу → **Install from Disk** → выберите `jewelmaker_studio-1.0.3.zip`. Распаковывать архив не нужно.
 3. JewelCraft не нужен. Если он установлен, его можно удалить: камни в старых файлах останутся.
 4. В 3D Viewport нажмите **N** и откройте вкладку **Jewelmaker**.
-5. На панели «Jewelmaker Studio» нажмите **Настроить сцену в миллиметрах**.
+5. На панели «Jewel Maker Studio CAD» нажмите **Настроить сцену в миллиметрах**.
 
 ## Язык
 
-Вкладка Jewelmaker → «С чего начать» или «Настройки» → поле **«Язык / Language»**: «Авто», «Русский», «English». То же поле есть в Edit → Preferences → Add-ons → Jewel Maker Studio.
+Вкладка Jewelmaker → «С чего начать» или «Настройки» → поле **«Язык / Language»**: «Авто», «Русский», «English». То же поле есть в Edit → Preferences → Add-ons → Jewel Maker Studio CAD.
 
 Подписи меняются сразу, перезапускать Blender не нужно, изделия и параметры остаются. «Авто» берёт язык Blender, а если он не задан или английский, то язык системы. На выбранном языке пишутся также сообщения, отчёты, паспорт, лист для станка и имена новых объектов. Имена уже созданных объектов не меняются.
 

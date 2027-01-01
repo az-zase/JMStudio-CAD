@@ -824,7 +824,7 @@ STEPS = (("Среда", t_env), ("Генераторы", t_generators), ("Кра
 
 
 def run(context, only=None):
-    rep = Report(f"Самодиагностика Jewelmaker Studio {compat.addon_version()}")
+    rep = Report(f"Самодиагностика Jewel Maker Studio CAD {compat.addon_version()}")
     rep.info(f"{platform.system()} {platform.release()}, Blender {compat.version_text()}, фоновый режим: {'да' if bpy.app.background else 'нет'}")
     win = context.window
     old = win.scene if win else None

@@ -139,7 +139,7 @@ def collect(context, ob, s, deep=True):
 
 
 def to_text(d):
-    out = [tr(f"ТЕХНИЧЕСКИЙ ПАСПОРТ: {d['title']}"), tr(f"{d['date']}, проект: {d['file']}, Jewelmaker Studio {d['addon']}, Blender {d['blender']}"), "=" * 64]
+    out = [tr(f"ТЕХНИЧЕСКИЙ ПАСПОРТ: {d['title']}"), tr(f"{d['date']}, проект: {d['file']}, Jewel Maker Studio CAD {d['addon']}, Blender {d['blender']}"), "=" * 64]
     for name, rows in d["sections"]:
         out += ["", name.upper()] + [f"  {a}: {b}" for a, b in rows]
     for name, head, rows in d["tables"]:
@@ -159,7 +159,7 @@ td.k{width:45%;color:#333}tr{page-break-inside:avoid}li{margin:1mm 0}@media prin
 def to_html(d):
     e = html.escape
     out = [tr(f"<!DOCTYPE html><html lang=\"ru\"><head><meta charset=\"utf-8\"><title>{e(d['title'])}: паспорт</title><style>{CSS}</style></head><body>"),
-           tr(f"<h1>Технический паспорт: {e(d['title'])}</h1><p class=\"m\">{e(d['date'])}, проект: {e(d['file'])}, Jewelmaker Studio {e(d['addon'])}, Blender {e(d['blender'])}</p>")]
+           tr(f"<h1>Технический паспорт: {e(d['title'])}</h1><p class=\"m\">{e(d['date'])}, проект: {e(d['file'])}, Jewel Maker Studio CAD {e(d['addon'])}, Blender {e(d['blender'])}</p>")]
     first = [x for x in d["sections"] if not x[0].startswith((tr("Параметры"), tr("Расчётные"))) and ": " not in x[0]]
     rest = [x for x in d["sections"] if x not in first]
 

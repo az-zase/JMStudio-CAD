@@ -1,10 +1,10 @@
-# Actual state of the functions, version 1.0.2
+# Actual state of the functions, version 1.0.3
 
 [Русский](STATUS.md) · **English**
 
 How to read it:
 
-- **Tested in Blender**: the function passed the self-test of one of the versions 0.9.2 to 0.14.0 in Blender 5.3.1 on Windows 11. Since 0.14.0 the labels, the prong layout (1.0.1) and the manifest (1.0.2) have changed. Version 1.0.1 has been opened in Blender 5.3.1: screenshots show the panels, a bangle with a stone track, the cuts and the render studio working. The full self-test of the 1.0 versions has not been run yet.
+- **Tested in Blender**: the function passed the self-test of one of the versions 0.9.2 to 0.14.0 in Blender 5.3.1 on Windows 11. Since 0.14.0 the labels, the prong layout (1.0.1) and the manifest (1.0.2) have changed, and 1.0.3 brings the new name. Version 1.0.1 has been opened in Blender 5.3.1: screenshots show the panels, a bangle with a stone track, the cuts and the render studio working. The full self-test of the 1.0 versions has not been run yet.
 - **Core only**: the calculation is checked by automated tests outside Blender.
 
 | Function | State | Checked by | Limits |
@@ -62,5 +62,6 @@ How to read it:
 - Version 1.0.0 differs from 0.14.0 in the number, the documents, the absence of notes in the code and one label (the gemstone “Emerald”). Otherwise the parsed code of both versions is identical.
 - 1.0.1 changes only the layout of prongs around the stone (`generators/settings.py`). It is checked by automated tests and on a simulator.
 - 1.0.2 changes the manifest and the note at the self-test and removes unused variables. A separate automated test checks the manifest rules; the archive has not been checked with `blender --command extension validate` yet.
-- Automated tests 1.0.2: 134 of 134.
+- 1.0.3 changes only the name: Jewel Maker Studio CAD. Pieces are built exactly as before.
+- Automated tests 1.0.3: 134 of 134.
 - Not checked by hand: the look of the panels, dragging sliders, the stone map over the viewport, importing the set into ArtCAM, export to BLEND, macOS and Linux.

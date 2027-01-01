@@ -14,7 +14,7 @@ body:
     attributes:
       label: Версия аддона / Add-on version
       description: Внизу панели «Настройки» / At the bottom of the Settings panel
-      placeholder: "1.0.2"
+      placeholder: "1.0.3"
     validations:
       required: true
   - type: input

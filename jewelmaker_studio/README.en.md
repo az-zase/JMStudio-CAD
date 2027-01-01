@@ -1,4 +1,4 @@
-# Jewel Maker Studio (JMStudio) 1.0.2
+# Jewel Maker Studio CAD (JMStudio CAD) 1.0.3
 
 [Русский](README.md) · **English**
 
@@ -13,14 +13,14 @@ Parametric jewelry CAD for Blender: from a stone and a prong to a render and a f
 ## Install
 
 1. Blender 5.0 or newer; the add-on is made for 5.3.
-2. Edit → Preferences → Add-ons → arrow at the top right → **Install from Disk** → choose `jewelmaker_studio-1.0.2.zip`. Do not unpack the archive.
+2. Edit → Preferences → Add-ons → arrow at the top right → **Install from Disk** → choose `jewelmaker_studio-1.0.3.zip`. Do not unpack the archive.
 3. JewelCraft is not needed. If you have it, you can remove it: stones in old files will stay.
 4. In the 3D Viewport press **N** and open the **Jewelmaker** tab.
-5. In the “Jewelmaker Studio” panel press **Set up the scene in millimeters**.
+5. In the “Jewel Maker Studio CAD” panel press **Set up the scene in millimeters**.
 
 ## Language
 
-Jewelmaker tab → “Getting started” or “Settings” → the **“Язык / Language”** field: “Авто / Auto”, “Русский”, “English”. The same field is in Edit → Preferences → Add-ons → Jewel Maker Studio.
+Jewelmaker tab → “Getting started” or “Settings” → the **“Язык / Language”** field: “Авто / Auto”, “Русский”, “English”. The same field is in Edit → Preferences → Add-ons → Jewel Maker Studio CAD.
 
 Labels change at once, there is no need to restart Blender, and pieces keep their parameters. “Auto” takes the language of Blender or, if that is not set or is English, the language of the system. Messages, reports, the passport, the machine sheet and the names of new objects follow the chosen language too. Objects that already exist keep their names.
 
